@@ -1,21 +1,24 @@
-# Layouts
+# Layouts and groups
 
 ```json  
-         layout: [
-                [
-                    'summary',
-                    'vaccinations'
-                ]
-                ,'regions'
-        ],
-            groups: [
-                {
-                    name: 'summary',
-                    title: 'Nation Summary',
-                    layout: [['cases', 'deaths','patients']]
-                }, 
-                {
-                    name: 'vaccinations',
+{
+   layout: 
+   [
+      [
+         'summary',
+         'vaccinations'
+      ]
+      ,'regions'
+   ],
+   groups: 
+   [
+      {
+          name: 'summary',
+          title: 'Nation Summary',
+          layout: [['cases', 'deaths','patients']]
+      }, 
+      {
+        name: 'vaccinations',
                     title: 'Vaccinations',
                     layout: [['vaccinated1', 'vaccinated2',['vaccinated3', 'vaccinated4']]]
                 }, 
@@ -27,5 +30,6 @@
                         ['covidDeaths','allDeaths']]
                     ]
                 }
-            ],
+            ]
+}
 ```
