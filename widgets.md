@@ -9,7 +9,7 @@
         "title": "1st Dose Vaccination",
         "dataField": "NumberVaccinated",
         "type": "stats",
-        "color": #f00,
+        "color": "#f00",
         "data": [..],
         "mode": "daily",
         "detail": dashboard.DETAIL_COMPACT,
