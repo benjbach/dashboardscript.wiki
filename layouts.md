@@ -18,18 +18,24 @@
           "layout": [["cases", "deaths","patients"]]
       }, 
       {
-        name: 'vaccinations',
-                    title: 'Vaccinations',
-                    layout: [['vaccinated1', 'vaccinated2',['vaccinated3', 'vaccinated4']]]
-                }, 
-                {
-                    name: 'regions',
-                    title: 'NHS Boards',
-                    layout: [
-                        [['regionsTestsNorm','covidInHospital','covidInICU'],
-                        ['covidDeaths','allDeaths']]
-                    ]
-                }
-            ]
+         "name": "vaccinations",
+         "title": "Vaccinations",
+         "layout": [["vaccinated1", "vaccinated2",["vaccinated3", "vaccinated4"]]]
+      }, 
+      {
+         "name": "regions",
+         "title": "NHS Boards",
+         "layout": [
+            [["regionsTestsNorm","covidInHospital","covidInICU"],
+            ["covidDeaths","allDeaths"]]
+         ]
+       }
+    ]
 }
 ```
+
+
+## Groups
+
+
+## Layouts
