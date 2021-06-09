@@ -27,7 +27,7 @@
 
 Fields with a start are 
 
-| field | Description | Required | Default |
+| Field | Description | Required | Default |
 |-------|-------------|----------|---------|
 | ``name`` | internal name of that widget | yes | |
 | ``title`` | Title shown on top of widget | no | will not display any |
