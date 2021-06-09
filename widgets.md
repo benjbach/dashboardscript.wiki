@@ -10,7 +10,7 @@
         "dataField": "NumberVaccinated",
         "type": "stats",
         "color": "#f00",
-        "data": [..],
+        "data": [{}{}{}],
         "mode": "daily",
         "detail": "compact",
         "conditions": [
