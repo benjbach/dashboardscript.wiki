@@ -2,20 +2,20 @@
 
 ```json  
 {
-   layout: 
+   "layout": 
    [
       [
-         'summary',
-         'vaccinations'
+         "summary",
+         "vaccinations"
       ]
-      ,'regions'
+      ,"regions"
    ],
-   groups: 
+   "groups": 
    [
       {
-          name: 'summary',
-          title: 'Nation Summary',
-          layout: [['cases', 'deaths','patients']]
+          "name": "summary",
+          "title": "Nation Summary",
+          "layout": [["cases", "deaths","patients"]]
       }, 
       {
         name: 'vaccinations',
