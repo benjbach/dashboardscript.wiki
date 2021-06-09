@@ -12,11 +12,11 @@
         "color": "#f00",
         "data": [..],
         "mode": "daily",
-        "detail": dashboard.DETAIL_COMPACT,
+        "detail": "compact",
         "conditions": [
-            "Dose" == "Dose 1"', 
-            "AgeBand" == "18 years and over"', 
-            "Product" == "Total"'
+            "'Dose' == 'Dose 1'", 
+            "'AgeBand' == '18 years and over'", 
+            "'Product' == 'Total'"
         ]
     }
     ]
