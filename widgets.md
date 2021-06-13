@@ -23,23 +23,30 @@
 }
 ```
 
-## Reference
+# Full reference
 
-Fields with a start are 
+## Data Parameters
 
 | Field | Description | Required | Default | **Dev comments** |
 |-------|-------------|----------|---------|------------------|
 | ``name`` | internal name of that widget | yes | | |
-| ``title`` | Title shown on top of widget | no | will not display any | |
 | ``dataField``| field name in each data element that should be displayed | yes | | Could be combined with ``data`` into a data object with the actual values (single value, array of objects, array with values) and data field in case this is an array of objects? |
-| ``color``| main color(s) for date in this widget | no | shades of grey | |
-| ``type``| {stats, geo, ... }. See [below](#type). | yes | | |
 | ``data``| a single object or an array of data objects | yes | |  |
 | ``mode``| {current, daily, cumulative, weekly, percent }. See [below](#mode). | yes | | Needs rethinking |
-| ``detail``| {detailed, narrow, compact}. See [below](#detail). | no | detailed | Does combine detail and aspect ratio for now. Tease them apart? Could also include array of low-level: meadian, trend, preview, eg? |
 | ``conditions``| an array of expressions (as strings) used to filter objects from the data under ``data`` | yes | | |
 
-### Fields for consideration
+## Visualization Parameters
+
+| Field | Description | Required | Default | **Dev comments** |
+|-------|-------------|----------|---------|------------------|
+| ``title`` | Title shown on top of widget | no | will not display any | |
+| ``color``| main color(s) for date in this widget | no | shades of grey | |
+| ``type``| {stats, geo, ... }. See [below](#type). | yes | | |
+| ``mode``| {current, daily, cumulative, weekly, percent }. See [below](#mode). | yes | | Needs rethinking |
+| ``detail``| {detailed, narrow, compact}. See [below](#detail). | no | detailed | Does combine detail and aspect ratio for now. Tease them apart? Could also include array of low-level: meadian, trend, preview, eg? |
+
+## Fields for consideration
+
 | Field | Description | Required | Default | **Dev comments** |
 |-------|-------------|----------|---------|------------------|
 | ``stats`` | Array of values this widget should show about the data: {mean, max, medium, min} | no | | How does this generalize to data other than time series? |
