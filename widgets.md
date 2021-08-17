@@ -43,7 +43,7 @@
 | ``color``| main color(s) for date in this widget | no | shades of grey | |
 | ``type``| {stats, geo, ... }. See [below](#type). | yes | | |
 | ``mode``| {current, daily, cumulative, weekly, percent }. See [below](#mode). | yes | | Needs rethinking |
-| ``detail``| {detailed, narrow, compact}. See [below](#detail). | no | detailed | Does combine detail and aspect ratio for now. Tease them apart? Could also include array of low-level: meadian, trend, preview, eg? |
+| ``detail``| ``detailed narrow, compact``. See [below](#detail). | no | detailed | Does combine detail and aspect ratio for now. Tease them apart? Could also include array of low-level: meadian, trend, preview, eg? |
 
 ## Fields for consideration
 
@@ -72,3 +72,7 @@ Type of data and visualization.
 
 
 ## Detail 
+
+* ``detailed``: Shows as much detail as possible
+* ``narrow``: Stretches widget horizontally
+* ``compact``: Makes widget compact
