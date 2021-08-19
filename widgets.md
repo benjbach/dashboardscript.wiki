@@ -1,18 +1,20 @@
 # Creating Widgets
 
 ## Example 
+
+The below code shows a simple widget creating a detailed linechart with some conditions on the data.
 ```json
 {
     "panels":[
      {
-        "name": "vaccinated1",
+        "id": "vaccinated1",
         "title": "1st Dose Vaccination",
         "dataField": "NumberVaccinated",
         "visualization": "linechart",
         "color": "#f00",
         "data": [{}{}{}],
         "mode": "daily",
-        "detail": "medium",
+        "detail": "detailed",
         "conditions": [
             "'Dose' == 'Dose 1'", 
             "'AgeBand' == '18 years and over'", 
