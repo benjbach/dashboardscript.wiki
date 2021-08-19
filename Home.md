@@ -11,7 +11,6 @@ A dashboard is specified in a `json` file, commonly called `config.json`. Below 
 
 ```javascript
 {  
-            {  
     layout: ['mygroup'], 
     groups: [
         {
