@@ -9,7 +9,7 @@ This section shows a simple example of how to script a dashboard.
 
 A dashboard is specified in a `json` file, commonly called `config.json`. Below is a very simple `config.json` that creates a dashboard with two time series.
 
-```json
+```javascript
 {  
             {  
     layout: ['mygroup'], 
