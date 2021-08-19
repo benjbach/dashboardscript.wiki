@@ -1,5 +1,6 @@
+# More complex example
 
-
+![](https://raw.githubusercontent.com/rampvis/rampvis.github.io/main/figures/dashboard-example-complex.png)
 
 
 Below is the code that specifies this dashboard. You can create the dashboard using the following line where div is the 
