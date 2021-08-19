@@ -1,12 +1,13 @@
 ![](https://raw.githubusercontent.com/rampvis/rampvis.github.io/main/figures/dashboard-example-complex.png)
 
 
-Below is the code that specifies this dashboard. You can create the dashboard using the following line where div is the 
+Below is the code that specifies this dashboard. You can create the dashboard using the following line where div is the d3 object of the element the dashboard should be attached to.
+
+For a simpler example, see [here](home)
 
 ```javascript
 dashboard.createDashboard(d3.select('#htmlParent), config)
 ```
-
 
 ```javascript
 var config = {  
