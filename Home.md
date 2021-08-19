@@ -65,9 +65,47 @@ A dataset can be visualized by one or more widgets. A widget is a small chart of
    data: Data.from(options.data, Data.Fields.HEALTH_BOARD_ICU),
    visualization: 'linechart',
    mode: dashboard.MODE_CURRENT,
-   detail: 'detailed',
-   normalized: true
+   detail: 'detailed'
 },
 ```
 
+To specify our data stream, this widget also should show full detail (`detail`), i.e., show detailed information about the data stream. There are two other options, `medium`, and `low` which are explained [here](widgets#detail).
 
+Our second widget in the example above is very similar, but renders the chart with `medium` detail. You can see the differences in the screenshot above.
+
+## Layouts and groups
+
+Finally, we need to specify a layout for out two widgets. First, widgets need to be inside a group. Then, the groups defines the layout for its widgets.
+
+```javascript
+groups: [
+   {
+      id: 'myGroup',
+      title: 'Two data streams',
+      layout: ['data1', 'data2']
+   }, 
+],
+````
+The group again has an `id`, a `title` that is shown in the dashboard, and a `layout`. In the above case, both widgets, referenced by their `id`, are laid out vertically. 
+
+To align them horizontally, nest them inside an array as in the following example.
+
+```javascript
+groups: [
+   {
+      id: 'myGroup',
+      title: 'Two data streams',
+      layout: [['data1', 'data2']]
+   }, 
+],
+````
+
+You can combine these two methods as described [here](layouts).
+
+Eventually, all we need to do is to align groups using the same layout mechanism. In our example, we have only one group to layout.
+
+```javascript
+layout: ['mygroup'], 
+```
+
+ 
