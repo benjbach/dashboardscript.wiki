@@ -13,7 +13,7 @@ A dashboard is specified in a `json` file, commonly called `config.json`. Below 
 
 ```javascript
 {  
-    layout: ['mygroup'], 
+    layout: ['myGroup'], 
     groups: [
         {
             id: 'myGroup',
@@ -26,7 +26,7 @@ A dashboard is specified in a `json` file, commonly called `config.json`. Below 
             id: 'data1', 
             title: 'My data stream 1',
             dataField: 'Lothian',
-            color: '#333',
+            color: '#777',
             data: Data.from(options.data, Data.Fields.HEALTH_BOARD_ICU),
             visualization: 'linechart',
             mode: dashboard.MODE_CURRENT,
@@ -36,7 +36,7 @@ A dashboard is specified in a `json` file, commonly called `config.json`. Below 
             id: 'data2',
             title: "My data stream 2",
             dataField: "Lothian",
-            color: '#555',
+            color: '#f77',
             data: Data.from(options.data, Data.Fields.HEALTH_BOARD_HOSPITAL),
             visualization: 'linechart',
             detail: 'medium',
