@@ -42,7 +42,7 @@
 |-------|-------------|----------|---------|------------------|
 | ``title`` | Title shown on top of widget | no | will not display any | |
 | ``color``| main color(s) for date in this widget | no | shades of grey | |
-| ``visualization``| {linechart, cargogram, barchart}. See [below](#type). | yes | | |
+| ``visualization``| {linechart, cargogram, barchart}. See [below](#visualization). | yes | | |
 | ``mode``| {current, daily, cumulative, weekly, percent }. See [below](#mode). | yes | | Needs rethinking |
 | ``detail``| ``high, medium, low``. See [below](#detail). | no | high | Does combine detail and aspect ratio for now. Tease them apart? Could also include array of low-level: meadian, trend, preview, eg? |
 
@@ -53,11 +53,11 @@
 | ``stats`` | Array of values this widget should show about the data: {mean, max, medium, min} | no | | How does this generalize to data other than time series? |
 
 
-## Type
+## Visalization
 
 Type of data and visualization. 
 
-| Type | Data Input | Visualization(s) | **Dev comments**|
+| Flag | Data Input | Visualization(s) | **Dev comments**|
 |------|------------|------------------|-----------------|
 |``linechart``| Array of values, or array of objects (with definition of ``dataField`` field. | Depending on ``detail``, shows trendcharts, trend arrow, stats, etc..| rename to ``time series`` |
 |``cartogram``| Array of objects with data value for a region | Cartogram | Does this do geo-temporal as well? |
