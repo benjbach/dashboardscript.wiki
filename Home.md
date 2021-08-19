@@ -7,7 +7,7 @@ This section shows a simple example of how to script a dashboard.
 
 # Simple Example Example
 
-![](/figures/dashboard-simple-example.png)
+![](https://github.com/rampvis/rampvis.github.io/blob/main/figures/dashboard-simple-example.png)
 
 A dashboard is specified in a `json` file, commonly called `config.json`. Below is a very simple `config.json` that creates a dashboard with two time series.
 
