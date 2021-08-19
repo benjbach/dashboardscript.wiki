@@ -1,5 +1,3 @@
-# More complex example
-
 ![](https://raw.githubusercontent.com/rampvis/rampvis.github.io/main/figures/dashboard-example-complex.png)
 
 
