@@ -35,7 +35,6 @@ The below code shows a simple widget creating a detailed linechart with some con
 |-------|-------------|----------|---------|------------------|
 | ``name`` | internal name of that widget | yes | | |
 | ``dataField``| field name in each data element that should be displayed | yes | | Could be combined with ``data`` into a data object with the actual values (single value, array of objects, array with values) and data field in case this is an array of objects? |
-| ``dataField``| field name in each data element that should be displayed | yes | | Could be combined with ``data`` into a data object with the actual values (single value, array of objects, array with values) and data field in case this is an array of objects? |
 | ``data``| a single object or an array of data objects | yes | |  |
 | ``mode``| {current, daily, cumulative, weekly, percent }. See [below](#mode). | yes | | Needs rethinking |
 | ``conditions``| an array of expressions (as strings) used to filter objects from the data under ``data`` | yes | | |
