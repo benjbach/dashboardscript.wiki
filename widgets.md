@@ -25,9 +25,11 @@ The below code shows a simple widget creating a detailed linechart with some con
 }
 ```
 
-# Full reference
+# Full reference 
 
-## Data Parameters
+## widget parameters
+
+### Data Parameters
 
 | Field | Description | Required | Default | **Dev comments** |
 |-------|-------------|----------|---------|------------------|
@@ -38,42 +40,31 @@ The below code shows a simple widget creating a detailed linechart with some con
 | ``mode``| {current, daily, cumulative, weekly, percent }. See [below](#mode). | yes | | Needs rethinking |
 | ``conditions``| an array of expressions (as strings) used to filter objects from the data under ``data`` | yes | | |
 
-## Visualization Parameters
+### Visualization Parameters
 
 | Field | Description | Required | Default | **Dev comments** |
 |-------|-------------|----------|---------|------------------|
 | ``title`` | Title shown on top of widget | no | will not display any | |
 | ``color``| main color(s) for date in this widget | no | shades of grey | |
-| ``visualization``| {linechart, cargogram, barchart}. See [below](#visualization). | yes | | |
-| ``mode``| {current, daily, cumulative, weekly, percent }. See [below](#mode). | yes | | Needs rethinking |
+| ``visualization``| {linechart, cargogram, barchart}. See [below](#Visualizations). | yes | | |
 | ``detail``| ``high, medium, low``. See [below](#detail). | no | high | Does combine detail and aspect ratio for now. Tease them apart? Could also include array of low-level: meadian, trend, preview, eg? |
+| ``layout``| {compact, vertical, horizontal}. See [below](#layout). | no| 'compact' | Needs implementation |
 
-## Fields for consideration
+### Fields for consideration
 
 | Field | Description | Required | Default | **Dev comments** |
 |-------|-------------|----------|---------|------------------|
 | ``stats`` | Array of values this widget should show about the data: {mean, max, medium, min} | no | | How does this generalize to data other than time series? |
 
+## Visualizations
 
-## Visalization
-
-Type of data and visualization. 
+Type of visualizations.
 
 | Flag | Data Input | Visualization(s) | **Dev comments**|
 |------|------------|------------------|-----------------|
 |``linechart``| Array of values, or array of objects (with definition of ``dataField`` field. | Depending on ``detail``, shows trendcharts, trend arrow, stats, etc..| rename to ``time series`` |
-|``cartogram``| Array of objects with data value for a region | Cartogram | Does this do geo-temporal as well? |
-|``barchart``| Array of objects with at least two attributes. This visualization type also requires the `group` flag to indicate which data attribute are the bars. | Bar chart | Does this do geo-temporal as well? | 
-
-### Fields for consideration
-| Type | Data Input | Visualization(s) | **Dev comments**|
-|------|------------|------------------|-----------------|
-|``single``| A single value | Could show that value with e.g., an icon | | 
-
-
-## Mode 
-
-
+|``cartogram``| Array of objects with data value for a region | Cartogram | rename 'geo' |
+|``barchart``| Array of objects with at least two attributes. This visualization type also requires the `group` flag to indicate which data attribute are the bars. | Bar chart | rename 'quantitative' | 
 
 ## Detail 
 
