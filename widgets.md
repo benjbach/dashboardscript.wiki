@@ -48,7 +48,7 @@ The below code shows a simple widget creating a detailed linechart with some con
 | ``color``| main color(s) for date in this widget | no | shades of grey | |
 | ``visualization``| {linechart, cargogram, barchart}. See [below](#Visualizations). | yes | | |
 | ``detail``| ``high, medium, low``. See [below](#detail). | no | high | Does combine detail and aspect ratio for now. Tease them apart? Could also include array of low-level: meadian, trend, preview, eg? |
-| ``layout``| {compact, vertical, horizontal}. See [below](#layout). | no| 'compact' | Needs implementation |
+| ``layout``| {compact, vertical, horizontal}. See [below](#layout). | no| 'compact' | NOT IMPLEMENTED |
 
 ### Fields for consideration
 
@@ -56,18 +56,27 @@ The below code shows a simple widget creating a detailed linechart with some con
 |-------|-------------|----------|---------|------------------|
 | ``stats`` | Array of values this widget should show about the data: {mean, max, medium, min} | no | | How does this generalize to data other than time series? |
 
-## Visualizations
+## Values 
+
+### Visualizations
 
 Type of visualizations.
 
 | Flag | Data Input | Visualization(s) | **Dev comments**|
 |------|------------|------------------|-----------------|
 |``linechart``| Array of values, or array of objects (with definition of ``dataField`` field. | Depending on ``detail``, shows trendcharts, trend arrow, stats, etc..| rename to ``time series`` |
-|``cartogram``| Array of objects with data value for a region | Cartogram | rename 'geo' |
-|``barchart``| Array of objects with at least two attributes. This visualization type also requires the `group` flag to indicate which data attribute are the bars. | Bar chart | rename 'quantitative' | 
+|``cartogram``| Array of objects with data value for a region | Cartogram | rename ``geo`` |
+|``barchart``| Array of objects with at least two attributes. This visualization type also requires the `group` flag to indicate which data attribute are the bars. | Bar chart | rename ``barchart`` | 
+|``gauge``| a single value with a min and max. | Some sort of progress bar or gauge | NOT IMPLEMENTED | 
 
-## Detail 
+### Detail 
 
-* ``detailed``: Shows as much detail as possible
-* ``narrow``: Stretches widget horizontally
-* ``compact``: Makes widget compact
+* ``high``: Shows as much detail as possible around the data
+* ``medium``: Provides a medium level of information
+* ``low``: Shows the least information possible while making the widget as small as possible.  
+
+### Layout
+
+* ``horizontal`` will pack each widget into a horizontal layout
+* ``vertical`` will pack each widget into a vertical layout
+* ``compact`` balances the aspect-ratio of each widget.
