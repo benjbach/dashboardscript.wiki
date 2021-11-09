@@ -46,7 +46,7 @@ The below code shows a simple widget creating a detailed linechart with some con
 | ``title`` | Title shown on top of widget | no | will not display any | |
 | ``color``| main color(s) for date in this widget | no | shades of grey | |
 | ``visualization``| {linechart, cargogram, barchart}. See [below](#Visualizations). | yes | | |
-| ``detail``| ``high, medium, low``. See [below](#detail). | no | high | Does combine detail and aspect ratio for now. Tease them apart? Could also include array of low-level: meadian, trend, preview, eg? |
+| ``detail``| ``high, medium, low``. See [below](#detail). | no | high | NOT IMPLEMENTED |
 | ``layout``| {compact, vertical, horizontal}. See [below](#layout). | no| 'compact' | NOT IMPLEMENTED |
 ### Fields for consideration
 
