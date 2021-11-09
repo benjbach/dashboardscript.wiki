@@ -27,9 +27,7 @@ The below code shows a simple widget creating a detailed linechart with some con
 
 # Full reference 
 
-## widget parameters
-
-### Data Parameters
+## Widget parameters
 
 | Field | Description | Required | Default | **Dev comments** |
 |-------|-------------|----------|---------|------------------|
@@ -38,11 +36,6 @@ The below code shows a simple widget creating a detailed linechart with some con
 | ``data``| a single object or an array of data objects | yes | |  |
 | ``mode``| {current, daily, cumulative, weekly, percent }. See [below](#mode). | yes | | Needs rethinking |
 | ``conditions``| an array of expressions (as strings) used to filter objects from the data under ``data`` | yes | | |
-
-### Visualization Parameters
-
-| Field | Description | Required | Default | **Dev comments** |
-|-------|-------------|----------|---------|------------------|
 | ``title`` | Title shown on top of widget | no | will not display any | |
 | ``color``| main color(s) for date in this widget | no | shades of grey | |
 | ``visualization``| {linechart, cargogram, barchart}. See [below](#Visualizations). | yes | | |
