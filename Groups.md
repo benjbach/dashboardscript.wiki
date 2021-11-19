@@ -13,17 +13,17 @@
    "groups": 
    [
       {
-          "name": "summary",
+          "id": "summary",
           "title": "Nation Summary",
           "layout": [["cases", "deaths","patients"]]
       }, 
       {
-         "name": "vaccinations",
+         "id": "vaccinations",
          "title": "Vaccinations",
          "layout": [["vaccinated1", "vaccinated2",["vaccinated3", "vaccinated4"]]]
       }, 
       {
-         "name": "regions",
+         "id": "regions",
          "title": "NHS Boards",
          "layout": [
             [["regionsTestsNorm","covidInHospital","covidInICU"],
