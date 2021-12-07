@@ -41,6 +41,12 @@ The below code shows a simple widget creating a detailed linechart with some con
 | ``visualization``| {linechart, cargogram, barchart}. See [below](#Visualizations). | yes | | |
 | ``detail``| ``high, medium, low``. See [below](#detail). | no | high | NOT IMPLEMENTED |
 | ``layout``| {compact, vertical, horizontal}. See [below](#layout). | no| 'compact' | NOT IMPLEMENTED |
+| ``trend'' | see below | | |
+
+ 	
+
+
+
 ### Fields for consideration
 
 | Field | Description | Required | Default | **Dev comments** |
@@ -71,3 +77,7 @@ Type of visualizations.
 * ``horizontal`` will pack each widget into a horizontal layout
 * ``vertical`` will pack each widget into a vertical layout
 * ``compact`` balances the aspect-ratio of each widget.
+
+### Trends
+* ``timewindow``: 7 // number of time steps in my time-array (i.e., last N time steps)
+* ``timeLabel``: '1 week’ // >> “over the last X.
