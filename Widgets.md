@@ -33,7 +33,8 @@ The below code shows a simple widget creating a detailed linechart with some con
 |-------|-------------|----------|---------|------------------|
 | ``name`` | internal name of that widget | yes | | |
 | ``dataField``| field name in each data element that should be displayed | yes | | Could be combined with ``data`` into a data object with the actual values (single value, array of objects, array with values) and data field in case this is an array of objects? |
-| ``data``| a single object or an array of data objects | yes | |  |
+| ``data``| a single object or an array of data objects | yes |
+ |  |
 | ``mode``| {current, daily, cumulative, weekly, percent }. See [below](#mode). | yes | | Needs rethinking |
 | ``conditions``| an array of expressions (as strings) used to filter objects from the data under ``data`` | yes | | |
 | ``title`` | Title shown on top of widget | no | will not display any | |
@@ -41,7 +42,11 @@ The below code shows a simple widget creating a detailed linechart with some con
 | ``visualization``| {linechart, cargogram, barchart}. See [below](#Visualizations). | yes | | |
 | ``detail``| ``high, medium, low``. See [below](#detail). | no | high | NOT IMPLEMENTED |
 | ``layout``| {compact, vertical, horizontal}. See [below](#layout). | no| 'compact' | NOT IMPLEMENTED |
-| ``trend'' | see below | | |
+| ``trend``| see below | no | 'none' | NOT IMPLEMENETED | 
+| ``min``| min value for the data shown  | no | '0' | NOT IMPLEMENETED (replacing ``mode``)| 
+| ``max``| max value for the data shown| no | max found in data stream | NOT IMPLEMENETED (replacing ``mode``)| 
+| ``timeUnit``| any sort of string | no | 'day' | NOT IMPLEMENETED (replacing ``mode``)| 
+| ``unit``| unit describing value | no | nothing | NOT IMPLEMENETED (replacing ``mode``)| 
 
  	
 
@@ -79,5 +84,5 @@ Type of visualizations.
 * ``compact`` balances the aspect-ratio of each widget.
 
 ### Trends
-* ``timewindow``: 7 // number of time steps in my time-array (i.e., last N time steps)
+* ``timeWindow``: 7 // number of time steps in my time-array (i.e., last N time steps)
 * ``timeLabel``: '1 week’ // >> “over the last X.
