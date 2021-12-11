@@ -35,18 +35,18 @@ The below code shows a simple widget creating a detailed linechart with some con
 | ``dataField``| field name in each data element that should be displayed | yes | | Could be combined with ``data`` into a data object with the actual values (single value, array of objects, array with values) and data field in case this is an array of objects? |
 | ``data``| a single object or an array of data objects | yes |
  |  |
-| ``mode``| {current, daily, cumulative, weekly, percent }. See [below](#mode). | yes | | Needs rethinking |
+| ``mode``:warning:| {current, daily, cumulative, weekly, percent }. See [below](#mode). | yes | | Needs rethinking |
 | ``conditions``| an array of expressions (as strings) used to filter objects from the data under ``data`` | yes | | |
 | ``title`` | Title shown on top of widget | no | will not display any | |
 | ``color``| main color(s) for date in this widget | no | shades of grey | |
 | ``visualization``| {linechart, cargogram, barchart}. See [below](#Visualizations). | yes | | |
 | ``detail``| ``high, medium, low``. See [below](#detail). | no | high | NOT IMPLEMENTED |
 | ``layout``| {compact, vertical, horizontal}. See [below](#layout). | no| 'compact' | NOT IMPLEMENTED |
-| ``trend``| see below | no | 'none' | NOT IMPLEMENETED | 
-| ``min``| min value for the data shown  | no | '0' | NOT IMPLEMENETED (replacing ``mode``)| 
-| ``max``| max value for the data shown| no | max found in data stream | NOT IMPLEMENETED (replacing ``mode``)| 
-| ``timeUnit``| any sort of string | no | 'day' | NOT IMPLEMENETED (replacing ``mode``)| 
-| ``unit``| unit describing value | no | nothing | NOT IMPLEMENETED (replacing ``mode``)| 
+| ``trend`` ::warning:| see below | no | 'none' | NOT IMPLEMENETED | 
+| ``min``:warning:| min value for the data shown  | no | '0' | NOT IMPLEMENETED (replacing ``mode``)| 
+| ``max``:warning:| max value for the data shown| no | max found in data stream | NOT IMPLEMENETED (replacing ``mode``)| 
+| ``timeUnit``:warning:| any sort of string | no | 'day' | NOT IMPLEMENETED (replacing ``mode``)| 
+| ``unit``:warning:| unit describing value | no | nothing | NOT IMPLEMENETED (replacing ``mode``)| 
 
  	
 
