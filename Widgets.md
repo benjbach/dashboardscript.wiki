@@ -47,10 +47,9 @@ The below code shows a simple widget creating a detailed linechart with some con
 | ``max``:warning:| max value for the data shown| no | max found in data stream | NOT IMPLEMENETED (replacing ``mode``)| 
 | ``timeUnit``:warning:| any sort of string | no | 'day' | NOT IMPLEMENETED (replacing ``mode``)| 
 | ``unit``:warning:| unit describing value | no | nothing | NOT IMPLEMENETED (replacing ``mode``)| 
+| ``categories``| used to display categories in data vis, e.g., bars in horizontal ``barchart'' | no | nothing | | 
 
  	
-
-
 
 ### Fields for consideration
 
