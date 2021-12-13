@@ -5,7 +5,7 @@
 The below code shows a simple widget creating a detailed linechart with some conditions on the data.
 ```json
 {
-    "panels":[
+    "widgets":[
      {
         "id": "vaccinated1",
         "title": "1st Dose Vaccination",
@@ -13,7 +13,8 @@ The below code shows a simple widget creating a detailed linechart with some con
         "visualization": "linechart",
         "color": "#f00",
         "data": [{}{}{}],
-        "mode": "daily",
+        "cumulative": false,
+        "timeUnit": "week",
         "detail": "detailed",
         "conditions": [
             "'Dose' == 'Dose 1'", 
