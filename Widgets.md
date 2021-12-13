@@ -48,6 +48,7 @@ The below code shows a simple widget creating a detailed linechart with some con
 | ``timeUnit``:warning:| any sort of string | no | 'day' | NOT IMPLEMENETED (replacing ``mode``)| 
 | ``unit``:warning:| unit describing value | no | nothing | NOT IMPLEMENETED (replacing ``mode``)| 
 | ``categories``| used to display categories in data vis, e.g., bars in horizontal ``barchart'' | no | nothing | | 
+| ``cumulative``| whether a time series contains cumulative values or not | no | ``false'' | | 
 
  	
 
