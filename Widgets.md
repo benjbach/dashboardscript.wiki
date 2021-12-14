@@ -20,7 +20,9 @@ The below code shows a simple widget creating a detailed linechart with some con
             "'Dose' == 'Dose 1'", 
             "'AgeBand' == '18 years and over'", 
             "'Product' == 'Total'"
-        ]
+        ], 
+        "min": 0, 
+        "max": 1000000
     }
     ]
 }
@@ -44,10 +46,10 @@ The below code shows a simple widget creating a detailed linechart with some con
 | ``detail``| ``high, medium, low``. See [below](#detail). | no | high | NOT IMPLEMENTED |
 | ``layout``| {compact, vertical, horizontal}. See [below](#layout). | no| 'compact' | NOT IMPLEMENTED |
 | ``trend`` ::warning:| see below | no | 'none' | NOT IMPLEMENETED | 
-| ``min``:warning:| min value for the data shown  | no | '0' | NOT IMPLEMENETED (replacing ``mode``)| 
-| ``max``:warning:| max value for the data shown| no | max found in data stream | NOT IMPLEMENETED (replacing ``mode``)| 
-| ``timeUnit``:warning:| any sort of string | no | ``day'' | NOT IMPLEMENETED (replacing ``mode``)| 
-| ``unit``:warning:| unit describing value | no | empty string | NOT IMPLEMENETED (replacing ``mode``)| 
+| ``min``| min value for the data shown  | no | '0' || 
+| ``max``| max value for the data shown| no | max found in data stream | | 
+| ``timeUnit``| any sort of string | no | ``day'' |  | 
+| ``unit``| unit describing value | no | empty string | | 
 | ``categories``| used to display categories in data vis, e.g., bars in horizontal ``barchart'' | no | nothing | | 
 | ``cumulative``| whether a time series contains cumulative values or not | no | ``false'' | | 
 | ``abbreviate``| abbreviates huge values in to ``k'' and ``M'' | no | ``false'' | | 
