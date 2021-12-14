@@ -45,7 +45,7 @@ The below code shows a simple widget creating a detailed linechart with some con
 | ``detail``| ``high, medium, low``. See [below](#detail). | no | high | NOT IMPLEMENTED |
 | ``layout``| {compact, vertical, horizontal}. See [below](#layout). | no| 'compact' | NOT IMPLEMENTED |
 | ``trend`` ::warning:| see below | no | 'none' | NOT IMPLEMENETED | 
-| ``min``| min value for the data shown  | no | '0' || 
+| ``min``| min value for the data shown  | no | min value found in data set || 
 | ``max``| max value for the data shown| no | max found in data stream | | 
 | ``timeUnit``| any sort of string | no | ``day'' |  | 
 | ``unit``| unit describing value | no | empty string | | 
